@@ -1,0 +1,60 @@
+# ── Python ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[oc]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+wheels/
+.eggs/
+
+# ── Virtual environments ──────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── uv ────────────────────────────────────────────────────────────────
+# uv.lock is intentionally committed for reproducible installs
+
+# ── Environment / secrets ─────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── SQLite databases ──────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Temporal dev server state ─────────────────────────────────────────
+temporal-dev.db
+temporal-dev.db-shm
+temporal-dev.db-wal
+
+# ── Node / frontend ───────────────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+.npm/
+
+# ── OS artefacts ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs / worker output ─────────────────────────────────────────────
+*.log
+logs/
+worker_output.txt
+worker_live.txt
